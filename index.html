@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7e9e7">
+  <meta name="description" content="Маленький новогодний подарок и наша история.">
+  <title>Подарок под замком</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <main>
+    <section id="lock-screen" class="screen lock-screen">
+      <div class="pixel-sparkles" aria-hidden="true">✦　·　✧　·　✦</div>
+      <p class="eyebrow">маленький секрет для тебя</p>
+      <h1>Подарок под замком</h1>
+      <div class="gift-wrap" aria-label="Закрытая коробка с подарком">
+        <div class="gift-bow"></div>
+        <div class="gift-lid"></div>
+        <div class="gift-box"><span class="lock">🔒</span></div>
+      </div>
+      <p class="question">Место нашего первого свидания</p>
+      <form id="answer-form">
+        <label class="sr-only" for="answer">Ответ</label>
+        <input id="answer" type="text" placeholder="Напиши ответ..." autocomplete="off" required>
+        <button type="submit">Открыть подарок</button>
+      </form>
+      <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      <p class="hint">Подсказка: там было скользко, но весело ♡</p>
+    </section>
+
+    <section id="memory-screen" class="screen memory-screen hidden">
+      <header class="story-heading">
+        <p class="eyebrow">наша маленькая история</p>
+        <p class="intro">Каждый кадр — маленькая часть нашей истории.</p>
+      </header>
+
+      <section class="gallery-section" aria-label="Галерея фотографий">
+        <div class="year-title"><span class="year-title-star">✦</span><h2>Вот что мы пережили за год</h2><span class="year-title-star">✦</span></div>
+        <div class="memory-marquee photo-marquee" aria-label="Первая лента — фотографии с 1 по 10">
+          <div class="memory-marquee-track photo-marquee-track" id="memory-marquee-track">
+            <div class="photo-sequence" id="memory-photo-sequence"></div>
+            <div class="photo-sequence photo-sequence-copy" id="memory-photo-sequence-copy" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="journey" id="journey" aria-label="Наши пиксельные человечки встречаются и идут вместе">
+          <svg class="ribbon" viewBox="0 0 1400 190" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M-20 100 C120 0 180 190 300 92 S490 8 600 100 S790 190 900 85 S1030 35 1120 100 S1280 10 1420 100" />
+          </svg>
+          <div class="walkers" aria-hidden="true">
+            <div class="pixel-person person-one">
+              <span class="head"></span><span class="torso"></span>
+              <span class="arm arm-left"></span><span class="arm arm-right"></span>
+              <span class="leg leg-left"></span><span class="leg leg-right"></span>
+            </div>
+            <div class="pixel-person person-two">
+              <span class="head"></span><span class="torso"></span>
+              <span class="arm arm-left"></span><span class="arm arm-right"></span>
+              <span class="leg leg-left"></span><span class="leg leg-right"></span>
+            </div>
+          </div>
+        </div>
+        <div class="photo-viewport bottom-photo-viewport">
+          <div class="photo-track" id="photo-track" aria-label="Фотографии с 11 по 20">
+            <div class="photo-sequence" id="photo-sequence"></div>
+            <div class="photo-sequence photo-sequence-copy" id="photo-sequence-copy" aria-hidden="true"></div>
+          </div>
+        </div>
+        <p class="little-note">Наша история движется дальше →</p>
+      </section>
+
+      <section class="reasons-section">
+        <div class="tiny-people" aria-hidden="true">▟ ▟</div>
+        <h2>Вот за что я тебя люблю</h2>
+        <p class="intro">Открывай окошки — за каждым спрятана одна из ста причин.</p>
+        <div class="reasons-grid" id="reasons-grid" aria-label="Сто причин"></div>
+        <p class="opened-count" id="opened-count" aria-live="polite">Открыто: 0 из 100</p>
+
+        <section class="bonus-section">
+          <h2>И ещё кое-что...</h2>
+          <p class="intro">Пять секретных карточек. Переворачивай их ♡</p>
+          <div class="bonus-grid" id="bonus-grid"></div>
+        </section>
+      </section>
+      <footer>С Новым годом. И спасибо за этот год вместе ♡</footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
